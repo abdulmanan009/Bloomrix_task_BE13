@@ -1,0 +1,44 @@
+Software Engineering / PHP & Laravel
+BE13 - Laravel Controllers and MVC Architecture
+Description
+Study the following topics:
+• MVC architecture in Laravel.
+• Controllers and their responsibilities.
+• Creating controllers using Artisan.
+• Controller methods.
+• Request objects.
+• Returning views.
+• Returning JSON responses.
+• Redirect responses.
+• Passing data from controllers to views.
+• Resource controllers.
+• Single-action controllers.
+• Invokable controllers.
+• Dependency injection in controllers.
+• Controller organization.
+• Thin controllers and separation of concerns.
+
+Instructions
+Understand Laravel's MVC architecture and learn how controllers process requests, interact with models, and return responses.
+
+Assignment Details
+Description
+Continue the company management application.
+Assignment Requirements:
+1. Create an EmployeeController.
+2. Implement:
+o index()
+o create()
+o store()
+o show()
+o edit()
+o update()
+o destroy()
+3. Create a DepartmentController.
+4. Implement corresponding CRUD methods.
+5. Pass employee and department data to views.
+6. Return appropriate redirects after successful operations.
+7. Display success and error messages.
+8. Use resource controllers and resource routes.
+9. Use dependency injection for request handling.
+10. Keep business logic out of the controller wherever practical.
